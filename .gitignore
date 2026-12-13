@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.map
+maps/
+analysis/
+manifest.json
+
+dumps/
+sources/
+sources-*/
+webpack/
